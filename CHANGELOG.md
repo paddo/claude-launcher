@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- TypeScript is no longer a peer dependency. The published bundle never used it.
+
 ## [0.11.2] - 2026-10-14
 
 ### Fixed
