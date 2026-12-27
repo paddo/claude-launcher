@@ -31,5 +31,5 @@ bun run build        # verify build works
 ## Code Style
 
 - TypeScript strict mode
-- ESLint for linting
+- oxlint for linting
 - Keep it simple - no over-engineering

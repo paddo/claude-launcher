@@ -14,8 +14,8 @@
     "build:binary": "bun build ./src/index.ts --compile --outfile dist/claude-launcher",
     "clean": "rm -rf dist",
     "dev": "bun run src/index.ts",
-    "lint": "eslint src/",
-    "lint:fix": "eslint src/ --fix",
+    "lint": "oxlint src/",
+    "lint:fix": "oxlint src/ --fix",
     "typecheck": "tsc --noEmit",
     "check": "bun run typecheck && bun run lint",
     "prepublishOnly": "bun run check && bun run build"
@@ -34,15 +34,9 @@
     "url": "https://github.com/paddo/claude-launcher"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.2",
     "@types/bun": "latest",
-    "@typescript-eslint/eslint-plugin": "^8",
-    "@typescript-eslint/parser": "^8",
-    "eslint": "^9",
-    "typescript-eslint": "^8.50.1"
-  },
-  "peerDependencies": {
-    "typescript": "^5"
+    "oxlint": "^1.99.0",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "@inquirer/prompts": "^8.1.0"
